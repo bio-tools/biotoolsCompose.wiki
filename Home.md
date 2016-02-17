@@ -51,5 +51,5 @@ Very roughly, a generic workflow for this use case could look like this (here wi
 For most of these operations there is more than one choice already, and the common (vendor) raw data formats are being added to EDAM. As alternatives to mzML and mzIdentML there are mzXML and pepXML, i.e. at least two alternatives for each data format. The analytical chemist does not know anything about these formats, (s)he only has the raw mass spectrometrydata from the peptides, and wants the amino acid indices out.
 
 # Earlier work
-If you re looking for more information on our work in this area (and also a  younger  EDAM example), you ll find most in my thesis book (available at http://link.springer.com/book/10.1007%2F978-3-642-45389-2
+If you're looking for more information on our work in this area (and also a  younger  EDAM example), you'll find most in AL's thesis book (available at http://link.springer.com/book/10.1007%2F978-3-642-45389-2
 
