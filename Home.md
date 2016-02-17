@@ -57,3 +57,7 @@ For most of these operations there is more than one choice already, and the comm
 
 # Earlier work
 If you're looking for more information on our work in this area (and also a  younger  EDAM example), you'll find most in AL's thesis book (available at http://link.springer.com/book/10.1007%2F978-3-642-45389-2
+
+A workflow element description language to specify wrappers that influenced Taverna was 
+Hajo N. /Krabbenhöft/, Steffen /Möller/, and Daniel Bayer. Integrating ARC Grid Middleware with Taverna Workflows. /Bioinformatics/, 24(9):1221--1222, /2008/  
+The current URL is taverna.nordugrid.org
