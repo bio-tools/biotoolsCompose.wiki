@@ -20,6 +20,8 @@ for a subset of selected tools for the test case sounds like a very good idea to
 
 Jon says ... "I'd prefer to annotate all tools to a high standard, so we can close this chapter.  Of course we can make the ones required for the paper / example the priority"
 
+Magnus says ... "In principle I agree, but we could focus on providing rich annotations on tools that are easy to integrate in workflows, i.e. can be run on the command line or are available as a Web Service.
+
 # Point for paper : hiding complexity
 The paragraph you wrote about which tools can use which input formats show very nicely the technical knowledge that is required. That this "disappears" into the annotations and the ontology, so that it is used by the workflow framework but hidden from the user, will make a good illustration for a paper...
 
