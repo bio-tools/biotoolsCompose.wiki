@@ -12,6 +12,9 @@ VS says ... "It would be great to show that there are actually quite a few workf
 
 AL says ... "The exploration of the possible workflows based on the annotations (without requiring the user to deal with the technicalities of the tool interfaces, such as input and output) is exactly what we aim to support with the PROPHETS plugin. The synthesis method it uses to compute the possible solutions is in fact in principle a network analysis, however a bit more sophisticated than "simple", for example allowing the user to express additional constraints that he wants to see fulfilled in the proposed workflows. This is described in publications on the framework, but I will also do my best to explain how it works on our example, that’s probably easier to follow then. PROPHETS also has some features to visualise the “solution space”, that is, the computed possible solutions, as a graph structure, so that might be one of the kind of figures you are hoping for."
 
+Magnus says ... "As a very small contribution to the motivational part, demonstrating the need for controlled vocabularies in metadata descriptions, one of my PhD students just got a paper accepted in the Journal of Scientometrics. Among other things, the paper looked at the word usage of researchers active in the same field and with a long history of publishing together, one example being Gary Glish and Scott McLuckey (see attachment). These names may not mean anything to you, but they are well known in the field of mass spectrometry (both are former presidents of the American Society for Mass Spectrometry). But the analysis showed that even these two researchers have individual language preferences. For example, Glish likes to specify that an apparatus was a “quadrupole ion trap” whereas McLuckey refers to the same apparatus as only an “ion trap”. Of course, some domain knowledge is needed to tease this out from the graph.
+We have a workflow that performs this type of analysis for any two researchers (or corpora), so if you have some example from the field of bioinformatics, we could include this as well. Not that this is really novel in any way. I suspect people in the field of proteomics or mass spec data analysis use terms like “alignment”, “search”, “annotation”, “convolution” to mean more than one thing. At the very least, it is possible to use established text mining methods to show the need for metadata and data analysis CVs."
+
 # Choice of tools
 Completing the Google spreadsheet:
 https://docs.google.com/spreadsheets/d/1DuYkelKKmgkFWHojbHE8wlJxFZhC2uZ8U8eUlgrAtNo/edit#gid=0
@@ -52,4 +55,3 @@ For most of these operations there is more than one choice already, and the comm
 
 # Earlier work
 If you're looking for more information on our work in this area (and also a  younger  EDAM example), you'll find most in AL's thesis book (available at http://link.springer.com/book/10.1007%2F978-3-642-45389-2
-
