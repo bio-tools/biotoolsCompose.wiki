@@ -60,4 +60,4 @@ If you're looking for more information on our work in this area (and also a  you
 
 A workflow element description language to specify wrappers that influenced Taverna was 
 Hajo N. /Krabbenhöft/, Steffen /Möller/, and Daniel Bayer. Integrating ARC Grid Middleware with Taverna Workflows. /Bioinformatics/, 24(9):1221--1222, /2008/  
-The current URL is taverna.nordugrid.org
+The current URL is http://taverna.nordugrid.org
