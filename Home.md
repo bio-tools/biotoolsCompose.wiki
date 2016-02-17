@@ -30,6 +30,7 @@ The paragraph you wrote about which tools can use which input formats show very 
 
 # biotoolsCompose on GitHub
 We can’t put the source code of PROPHETS etc. there, but of course links to the download sites of the releases, and I see no problems at the moment with putting the code and examples there that we create for this case. (Technically, what we create is “only” a PROPHETS project anyway, which like projects in Eclipse or other IDEs contains everything that is needed for an application, and can be stored and distributed independently.)
+
 PROPHETS website (with download link): [PROPHETS](http://ls5-www.cs.tu-dortmund.de/projects/prophets/index.php)
 
 # Command-line tools for example workflow
