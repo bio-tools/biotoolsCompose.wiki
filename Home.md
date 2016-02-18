@@ -61,6 +61,10 @@ https://bio.tools/resources/biotools-1.4/docs/biotools-1.4.html#Link22
 
 You'll see a tool can have more than one "function" (EDAM Operation), each of which can have more than one "input" and more than one "output".  Each "input" or "output" must have exactly one "dataType" (EDAM Data) and can have 0 or more supported "dataFormat" (EDAM Format).
 
+For the moment we proceed with the simple annotations (esp. single inputs/outputs). Having a closer look at the
+bio.tools modelling definitely should go on the list of things to discuss further.
+
+
 # Earlier work
 If you're looking for more information on our work in this area (and also a  younger  EDAM example), you'll find most in AL's thesis book (available at http://link.springer.com/book/10.1007%2F978-3-642-45389-2
 
